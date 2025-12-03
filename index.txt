@@ -1,0 +1,32 @@
+B. Part 2: Essay Questions (2.5 Grade):
+1. What is the difference between forEach and for...of? When would you use each? (0.5 Grade)
+
+for => you can add break and contion in your condition  
+
+for each => works on arrays 
+
+2. What is hoisting and what is the Temporal Dead Zone (TDZ)? Explain with examples. (0.5 Grade)
+
+hoisting => declare all variables at tje first code say > var = undefinde  
+
+TDZ=>      let ,constant > cannot access
+3. What are the main differences between == and ===? (0.5 Grade)
+
+== compare value 
+=== compare value and data type
+
+
+
+
+4. Explain how try-catch works and why it is important in async operations. (0.5 Grade)
+
+
+msh fahma mn chat lma ttshr7  hrg3laha😔
+
+
+
+
+5. What’s the difference between type conversion and coercion? Provide examples of each. (0.5 Grade)
+
+conversion => its custing convert numbers to string   ,boolen .... by devolper 
+ coercion  => its convert by java script 
